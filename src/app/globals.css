@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #171421;
+  --bg-surface: #1e1a2b;
+  --bg-elevated: #262136;
+  --bg-rail: #120f1b;
+  --border-subtle: rgba(243, 239, 232, 0.09);
+  --border-strong: rgba(243, 239, 232, 0.18);
+  --accent-lime: #d7f36a;
+  --accent-lavender: #b8a7e8;
+  --accent-coral: #ff786b;
+  --text-primary: #f3efe8;
+  --text-muted: #898596;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom editorial scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #120f1b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #302a44;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #484066;
+}
+
+/* Filmstrip perforation hairline utility */
+.editorial-rule {
+  border-color: rgba(243, 239, 232, 0.1);
+}
+
+.editorial-card {
+  background-color: #1e1a2b;
+  border: 1px solid rgba(243, 239, 232, 0.09);
+  border-radius: 14px;
+}
+
+.editorial-card-elevated {
+  background-color: #241f34;
+  border: 1px solid rgba(243, 239, 232, 0.12);
+  border-radius: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

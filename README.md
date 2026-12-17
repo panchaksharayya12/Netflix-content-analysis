@@ -8,8 +8,9 @@ An editorial streaming-catalogue intelligence dashboard analyzing **8,803 dedupl
 
 ## Live Deployment
 
-- **Live Website URL:** *Pending deployment — the direct production link will be added here once Vercel deployment is complete.*
-- **GitHub Repository:** `https://github.com/panchaksharayya12/Netflix-content-analysis.git`
+- **Live Dashboard:** [SCREENVAULT — Netflix Content Analysis Dashboard](https://netflix-content-analysis-one.vercel.app/)
+- **Direct Insights Link:** [SCREENVAULT — Insights Studio](https://netflix-content-analysis-one.vercel.app/insights)
+- **GitHub Repository:** [panchaksharayya12/Netflix-content-analysis](https://github.com/panchaksharayya12/Netflix-content-analysis)
 
 ---
 

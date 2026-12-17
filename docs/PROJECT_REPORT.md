@@ -2,6 +2,7 @@
 
 **Project Name:** SCREENVAULT  
 **Project Title:** Netflix Content Analysis Dashboard  
+**Live Deployment:** [https://netflix-content-analysis-one.vercel.app/](https://netflix-content-analysis-one.vercel.app/) ([Insights Studio](https://netflix-content-analysis-one.vercel.app/insights))  
 **Repository:** `https://github.com/panchaksharayya12/Netflix-content-analysis.git`  
 **Prepared Dataset Scope:** Netflix Movies and TV Shows (Kaggle, Shivam Bansal, CC0: Public Domain), snapshot through September 25, 2021  
 
